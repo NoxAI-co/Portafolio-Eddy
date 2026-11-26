@@ -439,5 +439,42 @@
         ]
       }
     ]
+  },
+  "categoria-repuestos": {
+    "secciones": [
+      {
+        "id": "categoria-repuestos",
+        "nombre": "Categoría de repuestos",
+        "descripcion": "Hero de la categoría, marcas (banner con forma inclinada), grupos de repuestos con «Cotizar» y «Ver productos» (panel que sube desde abajo, con buscador) y formulario de contacto. Datos de ejemplo: Filtración y Tren de rodaje.",
+        "uso": "<CategoriaRepuestos categoria={CATEGORIA_FILTRACION} />",
+        "dependencias": [
+          "next/image"
+        ],
+        "archivos": [
+          "repuestos/CategoriaRepuestos.tsx",
+          "repuestos/categorias-repuestos.ts"
+        ],
+        "destino": "#que-incluye-titulo",
+        "assets": [
+          "/partequipos/repuestos/filtracion/donaldson-cabecera.jpg",
+          "/partequipos/repuestos/filtracion/donaldson-logo.png",
+          "/partequipos/repuestos/filtracion/grupo-1.webp",
+          "/partequipos/repuestos/filtracion/grupo-2.webp",
+          "/partequipos/repuestos/filtracion/grupo-3.webp",
+          "/partequipos/repuestos/filtracion/grupo-4.webp",
+          "/partequipos/repuestos/filtracion/grupo-5.webp",
+          "/partequipos/repuestos/filtracion/grupo-6.webp",
+          "/partequipos/repuestos/filtracion/hero.png",
+          "/partequipos/repuestos/tren-de-rodaje/grupo-1.webp",
+          "/partequipos/repuestos/tren-de-rodaje/grupo-2.webp",
+          "/partequipos/repuestos/tren-de-rodaje/grupo-3.webp",
+          "/partequipos/repuestos/tren-de-rodaje/grupo-4.webp",
+          "/partequipos/repuestos/tren-de-rodaje/grupo-5.webp",
+          "/partequipos/repuestos/tren-de-rodaje/grupo-6.webp",
+          "/partequipos/repuestos/tren-de-rodaje/grupo-7.webp",
+          "/partequipos/repuestos/tren-de-rodaje/hero.jpg"
+        ]
+      }
+    ]
   }
 }

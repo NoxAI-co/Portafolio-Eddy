@@ -851,3 +851,55 @@ body {
   font-weight: 600;
   white-space: nowrap;
 }
+
+/* Panel «Ver productos» de las categorías de repuestos: sube desde abajo y
+   el velo aparece con un fundido. Si la animación no corre, el panel queda
+   abierto en su sitio (nada empieza oculto). */
+.panel-productos[open] {
+  animation: panel-sube 0.34s cubic-bezier(0.33, 1, 0.68, 1);
+}
+
+.panel-productos[open]::backdrop {
+  animation: velo-aparece 0.34s ease-out;
+}
+
+@keyframes panel-sube {
+  from {
+    transform: translateY(40px);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@keyframes velo-aparece {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* rueda del «ratón» del hero: baja y vuelve, siempre visible */
+.raton-rueda {
+  animation: raton-rueda 1.6s ease-in-out infinite;
+}
+
+@keyframes raton-rueda {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .panel-productos[open],
+  .panel-productos[open]::backdrop,
+  .raton-rueda {
+    animation: none;
+  }
+}
